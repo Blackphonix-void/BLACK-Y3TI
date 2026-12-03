@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="BuildLab - Learn, create and build amazing projects through easy step-by-step guides.">
+    <title>BuildLab | Build Something Amazing</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="static.js" defer></script>
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">
+        <span class="logo-icon">B</span>
+        BuildLab<span class="logo-dot">.</span>
+    </a>
+
+    <nav class="navigation">
+        <a href="index.html" class="active" data-i18n="navHome">Home</a>
+        <a href="about.html" data-i18n="navAbout">About</a>
+        <a href="contact.html" data-i18n="navContact">Contact</a>
+        <a href="index.html"
+        <button></button>
+        </a>
+    </nav>
+
+    <div class="header-actions">
+        <select id="languageSwitcher" aria-label="Select language">
+            <option value="en">English</option>
+            <option value="fr">Français</option>
+            <option value="es">Español</option>
+        </select>
+
+        <a href="#projects" class="button button-small" data-i18n="navExplore">
+            Explore
+        </a>
+    </div>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="eyebrow" data-i18n="homeEyebrow">
+                YOUR IDEAS START HERE
+            </span>
+
+            <h1 data-i18n="homeTitle">
+                Learn to build<br>
+                <span>almost anything.</span>
+            </h1>
+
+            <p data-i18n="homeDescription">
+                Discover projects, follow simple instructions,
+                learn new skills and turn your ideas into reality.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="button" data-i18n="homeButton">
+                    Explore Projects
+                </a>
+
+                <a href="about.html" class="button button-outline"
+                   data-i18n="learnMore">
+                    Learn More
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div>
+                    <strong>100+</strong>
+                    <span data-i18n="projectGuides">Project guides</span>
+                </div>
+
+                <div>
+                    <strong>6</strong>
+                    <span data-i18n="categories">Categories</span>
+                </div>
+
+                <div>
+                    <strong>5,000</strong>
+                    <span data-i18n="projectGoal">Project goal</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="visual-card visual-main">
+                <div class="visual-icon">⚡</div>
+                <h3>Build. Learn. Create.</h3>
+                <p>Turn imagination into something real.</p>
+            </div>
+
+            <div class="floating-card floating-top">
+                <span>01</span>
+                Start with an idea
+            </div>
+
+            <div class="floating-card floating-bottom">
+                <span>02</span>
+                Build something great
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="projects">
+        <div class="section-heading">
+            <span class="eyebrow" data-i18n="discoverEyebrow">
+                DISCOVER
+            </span>
+
+            <h2 data-i18n="discoverTitle">
+                Explore what you can build
+            </h2>
+
+            <p data-i18n="discoverDescription">
+                From electronics to robotics, find a project
+                that matches your curiosity.
+            </p>
+        </div>
+
+        <div class="category-grid">
+
+            <a href="#projects" class="category-card">
+                <div class="category-icon">⚡</div>
+                <h3 data-i18n="electronics">Electronics</h3>
+                <p data-i18n="electronicsDescription">
+                    Build circuits and explore electronic components.
+                </p>
+                <span>Explore →</span>
+            </a>
+
+            <a href="#projects" class="category-card">
+                <div class="category-icon">🤖</div>
+                <h3 data-i18n="robotics">Robotics</h3>
+                <p data-i18n="roboticsDescription">
+                    Design machines and bring robots to life.
+                </p>
+                <span>Explore →</span>
+            </a>
+
+            <a href="#projects" class="category-card">
+                <div class="category-icon">🔧</div>
+                <h3 data-i18n="arduino">Arduino</h3>
+                <p data-i18n="arduinoDescription">
+                    Learn microcontrollers through practical projects.
+                </p>
+                <span>Explore →</span>
+            </a>
+
+            <a href="#projects" class="category-card">
+                <div class="category-icon">📡</div>
+                <h3 data-i18n="esp32">ESP32</h3>
+                <p data-i18n="esp32Description">
+                    Experiment with wireless electronics and IoT.
+                </p>
+                <span>Explore →</span>
+            </a>
+
+            <a href="#projects" class="category-card">
+                <div class="category-icon">🍓</div>
+                <h3 data-i18n="raspberryPi">Raspberry Pi</h3>
+                <p data-i18n="raspberryDescription">
+                    Create computers, servers and smart devices.
+                </p>
+                <span>Explore →</span>
+            </a>
+
+            <a href="#projects" class="category-card">
+                <div class="category-icon">🛠️</div>
+                <h3 data-i18n="diy">DIY Projects</h3>
+                <p data-i18n="diyDescription">
+                    Make useful creations with everyday materials.
+                </p>
+                <span>Explore →</span>
+            </a>
+
+        </div>
+    </section>
+
+    <section class="feature-section">
+        <div class="feature-content">
+            <span class="eyebrow" data-i18n="learningEyebrow">
+                LEARN BY DOING
+            </span>
+
+            <h2 data-i18n="learningTitle">
+                Every great invention starts with a small idea.
+            </h2>
+
+            <p data-i18n="learningDescription">
+                BuildLab breaks projects into understandable steps.
+                Follow instructions, check off completed tasks
+                and learn as you build.
+            </p>
+
+            <a href="about.html" class="button" data-i18n="aboutBuildLab">
+                About BuildLab
+            </a>
+        </div>
+
+        <div class="feature-steps">
+            <div class="step-card">
+                <span>01</span>
+                <div>
+                    <h3 data-i18n="stepOne">Choose a project</h3>
+                    <p data-i18n="stepOneDescription">
+                        Find something interesting to build.
+                    </p>
+                </div>
+            </div>
+
+            <div class="step-card">
+                <span>02</span>
+                <div>
+                    <h3 data-i18n="stepTwo">Prepare your materials</h3>
+                    <p data-i18n="stepTwoDescription">
+                        Check the tools and components you need.
+                    </p>
+                </div>
+            </div>
+
+            <div class="step-card">
+                <span>03</span>
+                <div>
+                    <h3 data-i18n="stepThree">Follow the instructions</h3>
+                    <p data-i18n="stepThreeDescription">
+                        Complete each step at your own pace.
+                    </p>
+                </div>
+            </div>
+
+            <div class="step-card">
+                <span>04</span>
+                <div>
+                    <h3 data-i18n="stepFour">Finish your creation</h3>
+                    <p data-i18n="stepFourDescription">
+                        Test your project and enjoy what you made.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <span class="eyebrow" data-i18n="ctaEyebrow">
+            YOUR NEXT PROJECT AWAITS
+        </span>
+
+        <h2 data-i18n="ctaTitle">
+            Stop wondering. Start building.
+        </h2>
+
+        <p data-i18n="ctaDescription">
+            Your next great idea could start with BuildLab.
+        </p>
+
+        <a href="#projects" class="button" data-i18n="homeButton">
+            Explore Projects
+        </a>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <a href="index.html" class="logo">
+        <span class="logo-icon">B</span>
+        BuildLab<span class="logo-dot">.</span>
+    </a>
+
+    <p data-i18n="footerText">
+        Learn. Create. Build something amazing.
+    </p>
+
+    <div class="footer-links">
+        <a href="index.html" data-i18n="navHome">Home</a>
+        <a href="about.html" data-i18n="navAbout">About</a>
+        <a href="contact.html" data-i18n="navContact">Contact</a>
+    </div>
+
+    <span class="copyright">
+        © <span id="year"></span> BuildLab.
+        <span data-i18n="rights">All rights reserved.</span>
+    </span>
+</footer>
+
+</body>
+</html>

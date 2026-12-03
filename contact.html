@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact the BuildLab team.">
+    <title>Contact | BuildLab</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="static.js" defer></script>
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">
+        <span class="logo-icon">B</span>
+        BuildLab<span class="logo-dot">.</span>
+    </a>
+
+    <nav class="navigation">
+        <a href="index.html" data-i18n="navHome">Home</a>
+        <a href="about.html" data-i18n="navAbout">About</a>
+        <a href="contact.html" class="active" data-i18n="navContact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+        <select id="languageSwitcher" aria-label="Select language">
+            <option value="en">English</option>
+            <option value="fr">Français</option>
+            <option value="es">Español</option>
+        </select>
+
+        <a href="index.html#projects" class="button button-small"
+           data-i18n="navExplore">
+            Explore
+        </a>
+    </div>
+</header>
+
+<main>
+
+    <section class="page-hero">
+        <span class="eyebrow" data-i18n="contactEyebrow">
+            LET'S TALK
+        </span>
+
+        <h1 data-i18n="contactTitle">
+            Get in <span>touch.</span>
+        </h1>
+
+        <p data-i18n="contactSubtitle">
+            Have a question, suggestion or idea?
+            We'd like to hear from you.
+        </p>
+    </section>
+
+    <section class="section contact-section">
+
+        <div class="contact-information">
+            <span class="eyebrow" data-i18n="contactInfoEyebrow">
+                CONTACT BUILDLAB
+            </span>
+
+            <h2 data-i18n="contactInfoTitle">
+                Let's build something better.
+            </h2>
+
+            <p data-i18n="contactInfoDescription">
+                Whether you have found a problem, want to suggest
+                a project or simply want to share your thoughts,
+                use the form to get in touch.
+            </p>
+
+            <div class="contact-detail">
+                <div class="contact-icon">✉</div>
+                <div>
+                    <h3 data-i18n="contactEmailTitle">Email</h3>
+                    <p data-i18n="contactEmailText">
+                        No public email address has been configured yet.
+                    </p>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <div class="contact-icon">💡</div>
+                <div>
+                    <h3 data-i18n="contactSuggestionsTitle">Suggestions</h3>
+                    <p data-i18n="contactSuggestionsText">
+                        Share ideas for new projects and improvements.
+                    </p>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <div class="contact-icon">⚙</div>
+                <div>
+                    <h3 data-i18n="contactSupportTitle">Website support</h3>
+                    <p data-i18n="contactSupportText">
+                        Report website issues or problems.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+
+            <h2 data-i18n="formTitle">Send a message</h2>
+
+            <label for="name" data-i18n="formName">Your name</label>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                data-i18n-placeholder="formNamePlaceholder"
+                required
+                maxlength="80"
+            >
+
+            <label for="email" data-i18n="formEmail">Email address</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                data-i18n-placeholder="formEmailPlaceholder"
+                required
+                maxlength="254"
+            >
+
+            <label for="subject" data-i18n="formSubject">Subject</label>
+            <select id="subject" name="subject" required>
+                <option value="" data-i18n="formChooseSubject">
+                    Choose a subject
+                </option>
+                <option value="General question" data-i18n="subjectGeneral">
+                    General question
+                </option>
+                <option value="Project suggestion" data-i18n="subjectProject">
+                    Project suggestion
+                </option>
+                <option value="Website problem" data-i18n="subjectProblem">
+                    Website problem
+                </option>
+                <option value="Other" data-i18n="subjectOther">
+                    Other
+                </option>
+            </select>
+
+            <label for="message" data-i18n="formMessage">Your message</label>
+            <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Write your message here..."
+                data-i18n-placeholder="formMessagePlaceholder"
+                required
+                maxlength="3000"
+            ></textarea>
+
+            <button type="submit" class="button form-submit"
+                    data-i18n="formSend">
+                Send Message
+            </button>
+
+            <p class="form-notice" id="formNotice"
+               role="status" aria-live="polite"></p>
+
+            <p class="form-disclaimer" data-i18n="formDisclaimer">
+                This is currently a front-end demonstration.
+                Messages are not delivered or stored until a
+                backend service is connected.
+            </p>
+
+        </form>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    <a href="index.html" class="logo">
+        <span class="logo-icon">B</span>
+        BuildLab<span class="logo-dot">.</span>
+    </a>
+
+    <p data-i18n="footerText">
+        Learn. Create. Build something amazing.
+    </p>
+
+    <div class="footer-links">
+        <a href="index.html" data-i18n="navHome">Home</a>
+        <a href="about.html" data-i18n="navAbout">About</a>
+        <a href="contact.html" data-i18n="navContact">Contact</a>
+    </div>
+
+    <span class="copyright">
+        © <span id="year"></span> BuildLab.
+        <span data-i18n="rights">All rights reserved.</span>
+    </span>
+</footer>
+
+</body>
+</html>

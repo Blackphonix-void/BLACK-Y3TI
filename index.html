@@ -1,0 +1,675 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b12">
+
+    <title>Red Panda | Dining Experience</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <a href="#home" class="brand">
+            <img src="Red (2).png" alt="Red Panda Logo">
+
+            <span>
+                RED PANDA
+                <small>DINING EXPERIENCE</small>
+            </span>
+        </a>
+
+        <button class="mobile-menu" id="mobileMenu">
+            ☰
+        </button>
+
+        <nav id="mainNav">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#menu" class="nav-link">Menu</a>
+            <a href="#about" class="nav-link">Our Story</a>
+            <a href="#contact" class="nav-link">Contact</a>
+            <a href="templates.html"
+            <button>The Wise Society</button>
+            </a>
+            <a href="#book" class="nav-book">
+                Reserve a table ↗
+            </a>
+            
+        </nav>
+
+    </header>
+
+
+    <!-- SECRET AMBIENCE BUTTON -->
+
+    <aside class="side-control">
+
+        <span class="side-label">THE AMBIENCE</span>
+
+        <button
+            id="themeToggle"
+            class="theme-toggle"
+            aria-label="Switch background colour"
+            title="Change ambience"
+        >
+            <span class="toggle-knob">☼</span>
+        </button>
+
+        <span class="side-hint">LIGHT / DARK</span>
+
+    </aside>
+
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="hero section-wrap" id="home">
+
+            <div class="hero-copy">
+
+                <div class="eyebrow">
+                    <span></span>
+                    A LITTLE EXTRAORDINARY
+                </div>
+
+                <h1>
+                    Good food.<br>
+                    <em>Great company.</em><br>
+                    A little wonder.
+                </h1>
+
+                <p class="hero-text">
+                    A thoughtful menu, beautiful ingredients
+                    and an atmosphere made for moments
+                    worth remembering.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#book" class="button button-gold">
+                        Book your table ↗
+                    </a>
+
+                    <a href="#menu" class="text-link">
+                        Explore the menu ↓
+                    </a>
+
+                </div>
+
+                <div class="hero-meta">
+
+                    <div>
+                        <strong>69</strong>
+                        <span>MENU CREATIONS</span>
+                    </div>
+
+                    <i></i>
+
+                    <div>
+                        <strong>Made fresh</strong>
+                        <span>EVERY SINGLE DAY</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-art">
+
+                <div class="hero-image-frame">
+
+                    <img
+                        class="hero-food"
+                        src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85"
+                        alt="Restaurant signature dish"
+                    >
+
+                </div>
+
+                <div class="round-stamp">
+                    <span>MADE WITH</span>
+                    <b>♥</b>
+                    <span>INTENTION</span>
+                </div>
+
+                <div class="image-caption">
+                    <span>01 / SIGNATURE EXPERIENCE</span>
+                    <span>FRESH · SEASONAL · MEMORABLE</span>
+                </div>
+
+            </div>
+
+            <a href="#menu" class="scroll-cue">
+                <span></span>
+                SCROLL TO DISCOVER
+            </a>
+
+        </section>
+
+
+        <!-- ANIMATED TICKER -->
+
+        <section class="ticker">
+
+            <div class="ticker-track">
+
+                <span>SEASONAL INGREDIENTS</span>
+                ✳
+                <span>THOUGHTFUL COOKING</span>
+                ✳
+                <span>MADE FOR SHARING</span>
+                ✳
+                <span>GOOD TIMES, GREAT TASTE</span>
+                ✳
+                <span>SEASONAL INGREDIENTS</span>
+                ✳
+                <span>THOUGHTFUL COOKING</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- MENU -->
+
+        <section class="menu-section section-wrap" id="menu">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <div class="eyebrow">
+                        <span></span>
+                        THE GOOD STUFF
+                    </div>
+
+                    <h2>
+                        A menu with<br>
+                        <em>something for everyone.</em>
+                    </h2>
+
+                </div>
+
+                <p>
+                    From comforting favourites to little surprises,
+                    find your next favourite on the menu.
+                </p>
+
+            </div>
+
+
+            <div class="menu-toolbar">
+
+                <div class="menu-tabs">
+
+                    <button class="menu-tab active" data-category="dishes">
+                        Main dishes <b>32</b>
+                    </button>
+
+                    <button class="menu-tab" data-category="desserts">
+                        Desserts <b>18</b>
+                    </button>
+
+                    <button class="menu-tab" data-category="drinks">
+                        Drinks <b>19</b>
+                    </button>
+
+                </div>
+
+
+                <label class="search-box">
+
+                    <span>⌕</span>
+
+                    <input
+                        id="menuSearch"
+                        type="search"
+                        placeholder="Find something delicious..."
+                    >
+
+                </label>
+
+            </div>
+
+
+            <div class="menu-intro">
+
+                <span id="menuCount">32 creations</span>
+
+                <span>Prices in South African rand (ZAR)</span>
+
+            </div>
+
+
+            <div class="menu-grid" id="menuGrid"></div>
+
+
+            <div class="menu-foot">
+
+                <span>GOOD FOOD IS ALWAYS A GOOD IDEA.</span>
+
+                <a href="#book">
+                    Come hungry ↗
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESTAURANT FEATURE -->
+
+        <section class="feature-band">
+
+            <div class="feature-photo">
+
+                <img
+                    src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=85"
+                    alt="Elegant restaurant interior"
+                >
+
+            </div>
+
+
+            <div class="feature-copy">
+
+                <div class="eyebrow">
+                    <span></span>
+                    MORE THAN A MEAL
+                </div>
+
+                <h2>
+                    Make room for<br>
+                    <em>the moment.</em>
+                </h2>
+
+                <p>
+                    Whether it's a long-overdue catch-up,
+                    a celebration or simply Tuesday,
+                    there's a seat waiting for you.
+                </p>
+
+                <a href="#book" class="button button-outline">
+                    Make it a date ↗
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+
+        <section class="about-section section-wrap" id="about">
+
+            <div class="about-visual">
+
+                <div class="about-orbit"></div>
+
+                <img 
+                    src="Red (2).png"
+                    alt="Red Panda mascot"
+                style="border-radius: 50%;">
+
+                <div class="about-note">
+                    A place to<br>
+                    <em>feel at home.</em>
+                </div>
+
+            </div>
+
+
+            <div class="about-copy">
+
+                <div class="eyebrow">
+                    <span></span>
+                    A STORY SERVED WARM
+                </div>
+
+                <h2>
+                    Curious by nature.<br>
+                    <em>Passionate about food.</em>
+                </h2>
+
+                <p>
+                    Red Panda is built around a simple idea:
+                    the best meals bring people together.
+                    We pair welcoming hospitality with a
+                    playful approach to flavour, carefully
+                    prepared plates and a space where you
+                    can slow down.
+                </p>
+
+                <p>
+                    Our menu celebrates variety, comfort
+                    and discovery. Come for a quick bite,
+                    stay for another story.
+                </p>
+
+                <div class="about-values">
+
+                    <div>
+                        <b>01</b>
+                        <span>Fresh thinking</span>
+                    </div>
+
+                    <div>
+                        <b>02</b>
+                        <span>Warm hospitality</span>
+                    </div>
+
+                    <div>
+                        <b>03</b>
+                        <span>Memorable moments</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOOKING -->
+
+        <section class="booking-section" id="book">
+
+            <div class="booking-inner section-wrap">
+
+                <div class="booking-copy">
+
+                    <div class="eyebrow">
+                        <span></span>
+                        YOUR TABLE IS WAITING
+                    </div>
+
+                    <h2>
+                        Let's make<br>
+                        <em>a reservation.</em>
+                    </h2>
+
+                    <p>
+                        Tell us a little about your visit.
+                        Your email application will open
+                        with your booking details ready.
+                    </p>
+
+                    <div class="booking-contact">
+
+                        <span>Prefer to talk?</span>
+
+                        <a href="mailto:hello@redpanda.example">
+                            hello@redpanda.example ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <form class="booking-form" id="bookingForm">
+
+                    <div class="form-top">
+                        <span>TABLE REQUEST</span>
+                        <span>03 / BOOKING</span>
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <label>
+                            Your name
+
+                            <input
+                                name="name"
+                                required
+                                placeholder="Full name"
+                            >
+                        </label>
+
+                        <label>
+                            Email address
+
+                            <input
+                                name="email"
+                                type="email"
+                                required
+                                placeholder="you@example.com"
+                            >
+                        </label>
+
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <label>
+                            Date
+
+                            <input
+                                name="date"
+                                type="date"
+                                required
+                            >
+                        </label>
+
+                        <label>
+                            Time
+
+                            <select name="time" required>
+
+                                <option value="">Choose a time</option>
+
+                                <option>12:00</option>
+                                <option>13:00</option>
+                                <option>14:00</option>
+                                <option>17:00</option>
+                                <option>18:00</option>
+                                <option>19:00</option>
+                                <option>20:00</option>
+                                <option>21:00</option>
+
+                            </select>
+
+                        </label>
+
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <label>
+                            Guests
+
+                            <select name="guests" required>
+
+                                <option value="1">1 guest</option>
+                                <option value="2" selected>2 guests</option>
+                                <option value="3">3 guests</option>
+                                <option value="4">4 guests</option>
+                                <option value="5">5 guests</option>
+                                <option value="6">6 guests</option>
+                                <option value="7">7 guests</option>
+                                <option value="8">8 guests</option>
+
+                            </select>
+
+                        </label>
+
+
+                        <label>
+                            Occasion
+
+                            <select name="occasion">
+
+                                <option>Just because</option>
+                                <option>Birthday</option>
+                                <option>Anniversary</option>
+                                <option>Business meal</option>
+                                <option>Other celebration</option>
+
+                            </select>
+
+                        </label>
+
+                    </div>
+
+
+                    <label class="full-label">
+
+                        Anything we should know?
+
+                        <textarea
+                            name="notes"
+                            rows="3"
+                            placeholder="Dietary needs, special requests..."
+                        ></textarea>
+
+                    </label>
+
+
+                    <button class="button button-gold submit-button" type="submit">
+                        Request my table ↗
+                    </button>
+
+                    <p class="form-disclaimer">
+                        Your reservation is only confirmed
+                        once the restaurant replies.
+                    </p>
+
+                    <div id="formStatus" class="form-status"></div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section class="contact-section section-wrap" id="contact">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <div class="eyebrow">
+                        <span></span>
+                        SAY HELLO
+                    </div>
+
+                    <h2>
+                        Let's keep<br>
+                        <em>good company.</em>
+                    </h2>
+
+                </div>
+
+                <p>
+                    Questions, feedback or planning something
+                    special? We'd love to hear from you.
+                </p>
+
+            </div>
+
+
+            <div class="contact-grid">
+
+                <div class="contact-card">
+
+                    <span class="contact-icon">✉</span>
+
+                    <small>EMAIL US</small>
+
+                    <a href="mailto:hello@redpanda.example">
+                        hello@redpanda.example
+                    </a>
+
+                    <p>We'd love to hear from you.</p>
+
+                </div>
+
+
+                <div class="contact-card">
+
+                    <span class="contact-icon">⌖</span>
+
+                    <small>FIND US</small>
+
+                    <strong>Johannesburg, South Africa</strong>
+
+                    <p>Demo location. Update with your restaurant address.</p>
+
+                </div>
+
+
+                <div class="contact-card">
+
+                    <span class="contact-icon">◷</span>
+
+                    <small>OPENING HOURS</small>
+
+                    <strong>Tuesday – Sunday</strong>
+
+                    <p>12:00 – 22:00 · Closed Mondays</p>
+
+                </div>
+
+            </div>
+
+            <a href="#book" style="display: block; color: #d9b66c; font-size: 10px; letter-spacing: 2.5px; margin-top: 4px;">
+                Send us an email ↗
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <a href="#home" class="footer-brand">
+            RED PANDA
+            <span>DINING EXPERIENCE</span>
+        </a>
+
+        <span>
+            GOOD FOOD. GOOD PEOPLE. GOOD MEMORIES.
+        </span>
+
+        <a href="#home">BACK TO TOP ↑</a>
+
+        <small>
+            © <span id="year"></span> Red Panda.
+            Crafted with care.
+        </small>
+
+    </footer>
+
+
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
